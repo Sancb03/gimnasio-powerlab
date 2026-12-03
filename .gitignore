@@ -1,0 +1,28 @@
+# Visual Studio
+.vs/
+x64/
+x86/
+ARM64/
+Debug/
+Release/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.ipch
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.log
+*.exe
+
+# Compilación en terminal
+powerlab
+*.o
+*.out
+
+# macOS
+.DS_Store
+__MACOSX/
